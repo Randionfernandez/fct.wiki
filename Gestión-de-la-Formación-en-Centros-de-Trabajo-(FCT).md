@@ -2,9 +2,9 @@ Esta aplicación gestionará toda la documentación necesaria para iniciar y seg
 
 En esta wiki incorporaremos los documentos que servirán de base para el análisis, diseño e implementación de este proyecto.
 
-Recogidad de datos de empresa
-Acuerdos
-Anexos de prácticas
+*Recogidad de datos de empresa
+* Acuerdos
+* Anexos de prácticas
 Estancias
 Seguimiento de las prácticas
 Progrmación general de la FCT
