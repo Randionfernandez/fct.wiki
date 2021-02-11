@@ -1,3 +1,3 @@
 Aquí va el documento.
 
-[Recogida de datos de empresa](https://github.com/Randionfernandez/fct/blob/main/FCT%20fitxa_empresa%20recollida%20dades.doc)
+[Recogida de datos de empresa])   [Recogida de datos de empresa](https://docs.google.com/document/d/1lr8R3GjxnvOoXm_EBeKpYnutWDoT-sjdJymiHs5sXT0/edit?usp=sharing)
