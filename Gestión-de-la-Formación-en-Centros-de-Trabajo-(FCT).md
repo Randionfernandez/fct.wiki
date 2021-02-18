@@ -5,9 +5,9 @@ En esta wiki incorporaremos los documentos que servirán de base para el anális
 * Acuerdos
 * Anexos de prácticas
 * Estancias
-* Seguimiento de las prácticas
 * Progrmación general de la FCT
 * Programación específica de la FCT
+* Seguimiento de las prácticas
 * Informes valorativos
 * Encuesta de inserción laboral
 * Memoria de prácticas
