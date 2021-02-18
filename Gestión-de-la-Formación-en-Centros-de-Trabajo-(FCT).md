@@ -15,3 +15,9 @@ En esta wiki incorporaremos los documentos que servirán de base para el anális
 * Contactos con interlocutores: telefónico, email, visitas, etc.
 
 
+## Pantallazos
+Puedes consultar los pantallazos obtenidos del Gestib sobre la gestión de FCT 
+
+[Pantallazos Gestib sobre FCT](https://drive.google.com/drive/folders/1fpx3CuSOCaZHbiOM4KhDDRF3GJOZvwu_?usp=sharing)
+
+
